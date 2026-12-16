@@ -1,7 +1,7 @@
 import { connect } from 'cloudflare:sockets';
 
 const userID = '118930d3-6381-4d55-b90f-671324475cd5';
-const proxyIP = 'cdn.xn--b6gac.eu.org';
+const proxyIP = 'proxyip.fxxk.dedyn.io';
 
 export default {
   async fetch(request, env, ctx) {
