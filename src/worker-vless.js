@@ -226,7 +226,7 @@ async function handleUDPOutBound(webSocket, vlessResponseHeader, log) {
 
   transformStream.readable.pipeTo(new WritableStream({
     async write(chunk) {
-      const resp = await fetch('https://1.1.1', {
+      const resp = await fetch('https://dns.google/dns-query', {
         method: 'POST',
         headers: { 'content-type': 'application/dns-message' },
         body: chunk,
