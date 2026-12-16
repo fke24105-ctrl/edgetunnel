@@ -244,4 +244,8 @@ async function handleUDPOutBound(webSocket, vlessResponseHeader, log) {
     }
   })).catch((error) => {});
 
+  const writer = transformStream.writable.getWriter();
+  return { write(chunk) { writer.write(chunk); } };
+}
+
 
